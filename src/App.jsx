@@ -1,13 +1,13 @@
-
-import './App.css'
+import "./App.css";
 
 function App() {
-
   return (
     <>
-      <h1 className='text-3xl font-bold flex justify-center'>Currency Converter</h1>
+      <h1 className="text-3xl font-bold flex justify-center">
+        Currency Converter
+      </h1>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
